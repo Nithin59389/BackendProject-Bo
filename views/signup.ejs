@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <%- include('./partials/head') %>
+    <title>Signup</title>
+</head>
+<body>
+    <h1>Signup Page</h1>
+ <%- include('./partials/Nav') %>
+    <form action="/user/signup" method="POST">
+        <input type="text" name="fullName" placeholder="Full Name"><br><br>
+        <input type="email" name="email" placeholder="Email"><br><br>
+        <input type="password" name="password" placeholder="Password"><br><br>
+        <button type="submit">Signup</button>
+        <%- include('./partials/scripts') %>
+    </form>
+</body>
+</html>
